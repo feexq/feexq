@@ -6,7 +6,7 @@ I love building robust, clean, and well-architected software. With a focus on Ja
 
 ### Projects
 
-- **[Meal Planner System](https://github.com/feexq/meal-planner-system)** — Full-stack platform for personalized diet generation and nutrition tracking with an integrated grocery marketplace
+- **[Meal Planner System](https://github.com/feexq/meal-planner-system)** — Full-stack platform for personalized diet generation and nutrition tracking with an integrated grocery store
 
 - **[Game Market](https://github.com/feexq/game-market)** — Steam-inspired store featuring product browsing, customer management, and license-key activation(service-mock).
 

@@ -1,8 +1,8 @@
 ## Hi there 👋
 
-I'm Vladyslav Mozol, a passionate Java developer from Ukraine.
+I'm Vladyslav Mozol, a passionate Java developer.
 
-I love building robust, clean, and well-architected software. With a focus on Java ecosystem, I create scalable backend systems and user-friendly desktop applications that are maintainable, performant, and pleasant to work with.
+I'm a passionate Java developer who loves building robust, clean, and well-architected software: scalable, maintainable, and user-friendly solutions that are performant and pleasant to work with.
 
 ### Projects
 

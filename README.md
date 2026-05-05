@@ -2,7 +2,7 @@
 
 I'm Vladyslav Mozol, a passionate Java developer.
 
-I'm a passionate Java developer who loves building robust, clean, and well-architected software: scalable, maintainable, and user-friendly solutions that are performant and pleasant to work with.
+I love building robust, clean, and well-architected software: scalable, maintainable, and user-friendly solutions that are performant and pleasant to work with. I'm driven by solving complex problems and working on ambitious projects. Always looking to grow and take on new challenges.
 
 ### Projects
 
